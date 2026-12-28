@@ -1,0 +1,19 @@
+Person	System	Problem	Required action
+Madhuri Gavade	VPN	Former employee still has VPN access	Disable within 1 working day
+Aarti Deshpande	Directory	Former employee account enabled	Disable within 1 working day
+Aarti Deshpande	VPN	Former employee VPN enabled	Disable within 1 working day
+Harshad Shaikh	Directory	Former employee account enabled	Disable within 1 working day
+Harshad Shaikh	VPN	Former employee VPN enabled	Disable within 1 working day
+Seema Pujari	Directory	Expired contractor account enabled	Disable within 1 working day; notify sponsor
+Kailas Sawant	VPN	Expired contractor VPN enabled	Disable within 1 working day; notify sponsor
+Message to IT Team.
+Subject: Quarterly User Access Review Findings
+
+Dear IT Team,
+
+During the quarterly access review, I identified seven active-account findings involving five former employees or expired contractors.
+The affected accounts include directory and VPN access belonging to Aarti Deshpande, Harshad Shaikh, Madhuri Gavade, Seema Pujari and Kailas Sawant.
+Please prioritize disabling these accounts within one working day, as required by the access policy. The relevant contractor sponsors should also be notified.
+These actions will help prevent unauthorized access to company systems.
+Kind regards,
+Rashida Morris
